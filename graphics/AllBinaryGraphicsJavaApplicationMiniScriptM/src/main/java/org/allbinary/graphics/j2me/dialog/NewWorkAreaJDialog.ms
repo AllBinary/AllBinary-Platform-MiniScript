@@ -1,0 +1,350 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.graphics.j2me.dialog
+// jclass NewWorkAreaJDialog extends JDialog
+// jfield NewWorkAreaJDialog parent dimension xSizeJTextField ySizeJTextField nameJTextField
+NewWorkAreaJDialog__sinit = 0
+NewWorkAreaJDialog__clinit = function()
+    if (NewWorkAreaJDialog__sinit != 0) then
+        return 0
+    end if
+    globals.NewWorkAreaJDialog__sinit = 1
+    JDialog__clinit()
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog__initFields = function(this)
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog__init_4 = function(this, p_parent, p_modal, p_dimension, p_newName)
+    l_parent = 0
+    l_modal = 0
+    l_dimension = 0
+    l_newName = 0
+    l_submitButton = 0
+    l_e = 0
+    l_parent = p_parent
+    l_modal = p_modal
+    l_dimension = p_dimension
+    l_newName = p_newName
+    JDialog__init_2(this, l_parent, l_modal)
+    if (jexc != 0) then
+        return 0
+    end if
+    NewWorkAreaJDialog__initFields(this)
+    while 1
+        jm_initComponents_0(this)
+        if (jexc != 0) then
+            break
+        end if
+        NewWorkAreaJDialog__uset_parent(this, l_parent)
+        NewWorkAreaJDialog__uset_xSizeJTextField(this, JTextField__new_1(jr_str(jr_lit("jls_7459b7f2198c9982"))))
+        if (jexc != 0) then
+            break
+        end if
+        NewWorkAreaJDialog__uset_ySizeJTextField(this, JTextField__new_1(jr_str(jr_lit("jls_7459b7f2198c9982"))))
+        if (jexc != 0) then
+            break
+        end if
+        NewWorkAreaJDialog__uset_nameJTextField(this, JTextField__new_1(l_newName))
+        if (jexc != 0) then
+            break
+        end if
+        NewWorkAreaJDialog__uset_dimension(this, l_dimension)
+        l_submitButton = JButton__new_1(jr_str(jr_lit("jls_a36a293235e44e22")))
+        if (jexc != 0) then
+            break
+        end if
+        jm_addActionListener_1__hO(l_submitButton, NewWorkAreaJDialog_1__new_1(this))
+        if (jexc != 0) then
+            break
+        end if
+        jm_setSize_2__hII(this, 150, 100)
+        if (jexc != 0) then
+            break
+        end if
+        jm_setLayout_1__hO(jm_getContentPane_0(this), GridLayout__new_2(5, 2))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit("jls_8e61fe090df5fb3c"))))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit("jls_4fd2605ab4febfae"))))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit("jls_d9aceb7d02a14b61"))))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_nameJTextField(this))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit("jls_48e1207d20ba9317"))))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_xSizeJTextField(this))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), JLabel__new_1(jr_str(jr_lit("jls_dd5a19c51bdd02fd"))))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), NewWorkAreaJDialog__uget_ySizeJTextField(this))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(jm_getContentPane_0(this), l_submitButton)
+        if (jexc != 0) then
+            break
+        end if
+        jm_show_0(this)
+        if (jexc != 0) then
+            break
+        end if
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        jthrow(l_e)
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog__new_4 = function(p_parent, p_modal, p_dimension, p_newName)
+    this = 0
+    NewWorkAreaJDialog__clinit()
+    this = jnew(jcid_NewWorkAreaJDialog, jsize_NewWorkAreaJDialog)
+    NewWorkAreaJDialog__init_4(this, p_parent, p_modal, p_dimension, p_newName)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+NewWorkAreaJDialog__m_disposeNewDialog_0 = function(this)
+    l_canvasWidth = 0
+    l_canvasHeight = 0
+    l_newName = 0
+    l_workAreaJPanel = 0
+    l_e = 0
+    while 1
+        l_canvasWidth = Integer__new_1(jm_getText_0(NewWorkAreaJDialog__uget_xSizeJTextField(this)))
+        if (jexc != 0) then
+            break
+        end if
+        l_canvasHeight = Integer__new_1(jm_getText_0(NewWorkAreaJDialog__uget_ySizeJTextField(this)))
+        if (jexc != 0) then
+            break
+        end if
+        l_newName = jm_getText_0(NewWorkAreaJDialog__uget_nameJTextField(this))
+        if (jexc != 0) then
+            break
+        end if
+        if ((l_newName == 0) != 0) then
+            jthrow(GraphicsException__new_3(jr_str(jr_lit("jls_fe02ec9ab637b75d")), this, jr_str(jr_lit("jls_3465b7b4c68eb93e"))))
+            if (jexc != 0) then
+                break
+            end if
+        end if
+        l_workAreaJPanel = WorkAreaJPanel__new_4(l_newName, NewWorkAreaJDialog__uget_dimension(this), jm_intValue_0(l_canvasWidth), jm_intValue_0(l_canvasHeight))
+        if (jexc != 0) then
+            break
+        end if
+        jm_setLayout_1__hO(l_workAreaJPanel, GridLayout__new_2(1, 1))
+        if (jexc != 0) then
+            break
+        end if
+        jm_add_1__hO(NewWorkAreaJDialog__uget_parent(this), l_workAreaJPanel)
+        if (jexc != 0) then
+            break
+        end if
+        jm_dispose_0(this)
+        if (jexc != 0) then
+            break
+        end if
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        jthrow(l_e)
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog__m_initComponents_0 = function(this)
+    NewWorkAreaJDialog__u_addWindowListener_1__hO(this, NewWorkAreaJDialog_2__new_1(this))
+    if (jexc != 0) then
+        return 0
+    end if
+    NewWorkAreaJDialog__u_pack_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog__m_closeDialog_1__pO = function(this, p_evt)
+    l_evt = 0
+    l_evt = p_evt
+    NewWorkAreaJDialog__u_setVisible_1__hZ(this, 0)
+    if (jexc != 0) then
+        return 0
+    end if
+    NewWorkAreaJDialog__u_dispose_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog__s_main_1__pA = function(p_args)
+    l_args = 0
+    l_e = 0
+    NewWorkAreaJDialog__clinit()
+    l_args = p_args
+    while 1
+        jm_show_0(NewWorkAreaJDialog__new_4(MyFrame__new_0(), 1, Dimension__new_2(100, 100), jr_str(jr_lit("jls_16e9cb671c9c0ce9"))))
+        if (jexc != 0) then
+            break
+        end if
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+// jclass NewWorkAreaJDialog_1 extends ActionListener
+// jfield NewWorkAreaJDialog_1 jouter
+// jouter NewWorkAreaJDialog_1 NewWorkAreaJDialog
+NewWorkAreaJDialog_1__clinit = function()
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog_1__initFields = function(this)
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog_1__new_1 = function(p_jouter)
+    this = 0
+    this = jnew(jcid_NewWorkAreaJDialog_1, jsize_NewWorkAreaJDialog_1)
+    NewWorkAreaJDialog_1__uset_jouter(this, p_jouter)
+    ActionListener__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    NewWorkAreaJDialog_1__initFields(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+NewWorkAreaJDialog_1__m_actionPerformed_1__pO = function(this, p_evt)
+    l_evt = 0
+    l_e = 0
+    l_evt = p_evt
+    while 1
+        NewWorkAreaJDialog_1__u_disposeNewDialog_0(this)
+        if (jexc != 0) then
+            break
+        end if
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+// jclass NewWorkAreaJDialog_2 extends WindowAdapter
+// jfield NewWorkAreaJDialog_2 jouter
+// jouter NewWorkAreaJDialog_2 NewWorkAreaJDialog
+NewWorkAreaJDialog_2__clinit = function()
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog_2__initFields = function(this)
+    return 0
+    return 0
+end function
+NewWorkAreaJDialog_2__new_1 = function(p_jouter)
+    this = 0
+    this = jnew(jcid_NewWorkAreaJDialog_2, jsize_NewWorkAreaJDialog_2)
+    NewWorkAreaJDialog_2__uset_jouter(this, p_jouter)
+    WindowAdapter__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    NewWorkAreaJDialog_2__initFields(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+NewWorkAreaJDialog_2__m_windowClosing_1__pO = function(this, p_evt)
+    l_evt = 0
+    l_evt = p_evt
+    NewWorkAreaJDialog_2__u_closeDialog_1__hU(this, l_evt)
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_7459b7f2198c9982"] = [49, 50]
+jlsc["jls_a36a293235e44e22"] = [79, 107]
+jlsc["jls_8e61fe090df5fb3c"] = [80, 108, 101, 97, 115, 101, 32, 101, 110, 116, 101, 114]
+jlsc["jls_4fd2605ab4febfae"] = [32, 116, 104, 101, 32, 115, 105, 122, 101, 46]
+jlsc["jls_d9aceb7d02a14b61"] = [78, 97, 109, 101, 58]
+jlsc["jls_48e1207d20ba9317"] = [88, 58, 32]
+jlsc["jls_dd5a19c51bdd02fd"] = [89, 58, 32]
+jlsc["jls_fe02ec9ab637b75d"] = [78, 111, 32, 78, 97, 109, 101]
+jlsc["jls_3465b7b4c68eb93e"] = [100, 105, 115, 112, 111, 115, 101, 78, 101, 119, 68, 105, 97, 108, 111, 103]
+jlsc["jls_16e9cb671c9c0ce9"] = [116, 101, 115, 116, 105, 110, 103]
+

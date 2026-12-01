@@ -1,0 +1,130 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.business.init
+// jclass LicenseInitInfoUtil extends Object
+// jfield LicenseInitInfoUtil INITFILENAME ABOUT PRIVACY_POLICY OFFICIAL_ALLBINARY_SERVICES_SERVER
+LicenseInitInfoUtil__sinit = 0
+LicenseInitInfoUtil__sv_instance = 0
+LicenseInitInfoUtil__sget_instance = function()
+    LicenseInitInfoUtil__clinit()
+    return LicenseInitInfoUtil__sv_instance
+    return 0
+end function
+LicenseInitInfoUtil__sset_instance = function(v)
+    LicenseInitInfoUtil__clinit()
+    globals.LicenseInitInfoUtil__sv_instance = v
+    return v
+    return 0
+end function
+LicenseInitInfoUtil__clinit = function()
+    if (LicenseInitInfoUtil__sinit != 0) then
+        return 0
+    end if
+    globals.LicenseInitInfoUtil__sinit = 1
+    Object__clinit()
+    globals.LicenseInitInfoUtil__sv_instance = LicenseInitInfoUtil__new_0()
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__initFields = function(this)
+    LicenseInitInfoUtil__uset_INITFILENAME(this, jr_str(jr_lit("jls_3b95509bd048e3c6")))
+    if (jexc != 0) then
+        return 0
+    end if
+    LicenseInitInfoUtil__uset_ABOUT(this, jr_str(jr_lit("jls_5a0e5f9d8f84a8b8")))
+    if (jexc != 0) then
+        return 0
+    end if
+    LicenseInitInfoUtil__uset_PRIVACY_POLICY(this, jr_str(jr_lit("jls_bc33e99a05de7855")))
+    if (jexc != 0) then
+        return 0
+    end if
+    LicenseInitInfoUtil__uset_OFFICIAL_ALLBINARY_SERVICES_SERVER(this, jr_str(jr_lit("jls_c18c00fe40331623")))
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__s_getInstance_0 = function()
+    LicenseInitInfoUtil__clinit()
+    return LicenseInitInfoUtil__sget_instance()
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__m_setFilePath_1__pS = function(this, p_filePath)
+    l_filePath = 0
+    l_filePath = p_filePath
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    LicenseInitInfoUtil__initFields(this)
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__new_0 = function()
+    this = 0
+    LicenseInitInfoUtil__clinit()
+    this = jnew(jcid_LicenseInitInfoUtil, jsize_LicenseInitInfoUtil)
+    LicenseInitInfoUtil__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+LicenseInitInfoUtil__m_write_1__pO = function(this, p_initData)
+    l_initData = 0
+    l_initData = p_initData
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__m_read_0 = function(this)
+    return jm_readAgain_1__hI(this, 0)
+    return 0
+    return 0
+end function
+LicenseInitInfoUtil__m_readAgain_1__pI = function(this, p_initializeCounter)
+    l_initializeCounter = 0
+    l_licenseInitInfo = 0
+    l_initializeCounter = p_initializeCounter
+    l_licenseInitInfo = LicenseInitInfo__new_0()
+    if (jexc != 0) then
+        return 0
+    end if
+    jm_clearServers_0(l_licenseInitInfo)
+    if (jexc != 0) then
+        return 0
+    end if
+    jm_addServer_1__hS(l_licenseInitInfo, LicenseInitInfoUtil__uget_OFFICIAL_ALLBINARY_SERVICES_SERVER(this))
+    if (jexc != 0) then
+        return 0
+    end if
+    return l_licenseInitInfo
+    return 0
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_3b95509bd048e3c6"] = [108, 105, 99, 101, 110, 115, 101, 105, 110, 105, 116, 100, 97, 116, 97, 46, 100, 97, 116]
+jlsc["jls_5a0e5f9d8f84a8b8"] = [97, 98, 111, 117, 116]
+jlsc["jls_bc33e99a05de7855"] = [112, 114, 105, 118, 97, 99, 121, 95, 112, 111, 108, 105, 99, 121]
+jlsc["jls_c18c00fe40331623"] = [104, 116, 116, 112, 115, 58, 47, 47, 115, 101, 114, 118, 105, 99, 101, 115, 46, 97, 108, 108, 98, 105, 110, 97, 114, 121, 46, 99, 111, 109, 47, 76, 105, 99, 83, 101, 114, 118, 47, 115, 101, 114, 118, 101, 114, 115, 115, 108, 46, 112, 104, 112]
+

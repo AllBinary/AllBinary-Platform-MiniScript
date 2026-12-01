@@ -1,0 +1,106 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.input
+// jclass AllBinarySensorManager extends Object
+// jfield AllBinarySensorManager ORIENTATION_SENSOR_INPUT ORIENTATION_TYPE list
+AllBinarySensorManager__sinit = 0
+AllBinarySensorManager__sv_instance = 0
+AllBinarySensorManager__sget_instance = function()
+    AllBinarySensorManager__clinit()
+    return AllBinarySensorManager__sv_instance
+    return 0
+end function
+AllBinarySensorManager__sset_instance = function(v)
+    AllBinarySensorManager__clinit()
+    globals.AllBinarySensorManager__sv_instance = v
+    return v
+    return 0
+end function
+AllBinarySensorManager__clinit = function()
+    if (AllBinarySensorManager__sinit != 0) then
+        return 0
+    end if
+    globals.AllBinarySensorManager__sinit = 1
+    Object__clinit()
+    globals.AllBinarySensorManager__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
+    return 0
+end function
+AllBinarySensorManager__initFields = function(this)
+    AllBinarySensorManager__uset_ORIENTATION_SENSOR_INPUT(this, jr_str(jr_lit("jls_a220a80275855881")))
+    if (jexc != 0) then
+        return 0
+    end if
+    AllBinarySensorManager__uset_ORIENTATION_TYPE(this, jr_str(jr_lit("jls_500acaf3a6207e95")))
+    if (jexc != 0) then
+        return 0
+    end if
+    AllBinarySensorManager__uset_list(this, BasicArrayListD__new_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+AllBinarySensorManager__s_getInstance_0 = function()
+    AllBinarySensorManager__clinit()
+    if ((AllBinarySensorManager__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0) then
+        AllBinarySensorManager__sset_instance(AllBinarySensorManager__new_0())
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    return AllBinarySensorManager__sget_instance()
+    return 0
+    return 0
+end function
+AllBinarySensorManager__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    AllBinarySensorManager__initFields(this)
+    return 0
+    return 0
+end function
+AllBinarySensorManager__new_0 = function()
+    this = 0
+    AllBinarySensorManager__clinit()
+    this = jnew(jcid_AllBinarySensorManager, jsize_AllBinarySensorManager)
+    AllBinarySensorManager__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+AllBinarySensorManager__m_init_0 = function(this)
+    return 0
+    return 0
+end function
+AllBinarySensorManager__m_getSensorNamesList_0 = function(this)
+    return AllBinarySensorManager__uget_list(this)
+    return 0
+    return 0
+end function
+AllBinarySensorManager__m_shutdown_0 = function(this)
+    return 0
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_a220a80275855881"] = [79, 114, 105, 101, 110, 116, 97, 116, 105, 111, 110, 32, 83, 101, 110, 115, 111, 114, 32, 73, 110, 112, 117, 116]
+jlsc["jls_500acaf3a6207e95"] = [79, 114, 105, 101, 110, 116, 97, 116, 105, 111, 110, 32, 84, 121, 112, 101]
+

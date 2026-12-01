@@ -1,0 +1,130 @@
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass PlatformKeyFactory extends Object
+// jfield PlatformKeyFactory androidKeyFactory
+PlatformKeyFactory__sinit = 0
+PlatformKeyFactory__sv_instance = 0
+PlatformKeyFactory__sget_instance = function()
+    PlatformKeyFactory__clinit()
+    return PlatformKeyFactory__sv_instance
+    return 0
+end function
+PlatformKeyFactory__sset_instance = function(v)
+    PlatformKeyFactory__clinit()
+    globals.PlatformKeyFactory__sv_instance = v
+    return v
+    return 0
+end function
+PlatformKeyFactory__clinit = function()
+    if (PlatformKeyFactory__sinit != 0) then
+        return 0
+    end if
+    globals.PlatformKeyFactory__sinit = 1
+    Object__clinit()
+    globals.PlatformKeyFactory__sv_instance = jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())
+    return 0
+    return 0
+end function
+PlatformKeyFactory__initFields = function(this)
+    PlatformKeyFactory__uset_androidKeyFactory(this, ActivityFractureControllerUtilFactory__s_getInstance_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+PlatformKeyFactory__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return PlatformKeyFactory__initFields(this)
+    return 0
+end function
+PlatformKeyFactory__new_0 = function()
+    this = 0
+    PlatformKeyFactory__clinit()
+    this = jnew(jcid_PlatformKeyFactory, jsize_PlatformKeyFactory)
+    PlatformKeyFactory__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+PlatformKeyFactory__s_getInstance_0 = function()
+    PlatformKeyFactory__clinit()
+    if ((PlatformKeyFactory__sget_instance() == jgetf_NULL_OBJECT(NullUtil__s_getInstance_0())) != 0) then
+        PlatformKeyFactory__sset_instance(PlatformKeyFactory__new_0())
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    return PlatformKeyFactory__sget_instance()
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_getString_1__pI = function(this, p_keyCode)
+    l_keyCode = 0
+    l_keyCode = p_keyCode
+    return AndroidGameKey__s_getString_1__hI(l_keyCode)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isSubmission_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isSubmission_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isDelete_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isDelete_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isBackSpace_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isBackSpace_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isLeft_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isLeft_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isRight_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isRight_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isUp_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isUp_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isDown_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isDown_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+PlatformKeyFactory__m_isEnter_1__pO = function(this, p_input)
+    l_input = 0
+    l_input = p_input
+    return jm_isEnter_1__hO(PlatformKeyFactory__uget_androidKeyFactory(this), l_input)
+    return 0
+    return 0
+end function
+

@@ -1,0 +1,83 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2022 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.time
+// jclass GameTickTimeDelayHelper extends Object
+// jfield GameTickTimeDelayHelper timeDelta startTime lastStartTime
+GameTickTimeDelayHelper__sinit = 0
+GameTickTimeDelayHelper__clinit = function()
+    if (GameTickTimeDelayHelper__sinit != 0) then
+        return 0
+    end if
+    globals.GameTickTimeDelayHelper__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end function
+GameTickTimeDelayHelper__initFields = function(this)
+    return 0
+    return 0
+end function
+GameTickTimeDelayHelper__init_1 = function(this, p_startTime)
+    l_startTime = 0
+    l_startTime = p_startTime
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    GameTickTimeDelayHelper__initFields(this)
+    GameTickTimeDelayHelper__uset_startTime(this, l_startTime)
+    GameTickTimeDelayHelper__uset_lastStartTime(this, 0)
+    return 0
+    return 0
+end function
+GameTickTimeDelayHelper__new_1 = function(p_startTime)
+    this = 0
+    GameTickTimeDelayHelper__clinit()
+    this = jnew(jcid_GameTickTimeDelayHelper, jsize_GameTickTimeDelayHelper)
+    GameTickTimeDelayHelper__init_1(this, p_startTime)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+GameTickTimeDelayHelper__m_setStartTime_0 = function(this)
+    GameTickTimeDelayHelper__uset_startTime(this, System__s_currentTimeMillis_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    return GameTickTimeDelayHelper__uget_startTime(this)
+    return 0
+    return 0
+end function
+GameTickTimeDelayHelper__m_loop_0 = function(this)
+    if ((GameTickTimeDelayHelper__uget_lastStartTime(this) == Long__sget_MIN_VALUE()) != 0) then
+        GameTickTimeDelayHelper__uset_timeDelta(this, 0)
+    else
+        GameTickTimeDelayHelper__uset_timeDelta(this, jlsub(System__s_currentTimeMillis_0(), GameTickTimeDelayHelper__uget_lastStartTime(this)))
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    return 0
+    return 0
+end function
+GameTickTimeDelayHelper__m_getTimeFromStart_0 = function(this)
+    return jlsub(GameTickTimeDelayHelper__uget_startTime(this), GameTickTimeDelayHelper__uget_lastStartTime(this))
+    return 0
+    return 0
+end function
+

@@ -1,0 +1,76 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>GameJ2MEOptionalLibraryPOMMiniScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>GameJ2MEOptionalLibraryPOMMiniScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+
+
+
+    <modules>
+        
+        <!--<module>../../ProgressLazyJ2MEJavaLibraryMiniScriptM</module>-->
+        <!--
+                <module>../../games/GameScoresBaseHTMLLibraryMiniScriptM</module>
+                <module>../../games/GameScoresJ2MEJavaLibraryMiniScriptM</module>
+                <module>../../../allbinary_src/licensing/RemoteXmlRpcJavaLibraryMiniScriptM</module>
+                <module>../../games/GameScoresLocalLibraryMiniScriptM</module>
+                <module>../../games/GameScoresRemoteAndLocalLibraryMiniScriptM</module>
+        -->
+<!-- in GameJ2MELibraryPOM <module>../../media/graphics/ImageCacheJ2MEJavaLibraryMiniScriptM</module>-->
+        <!--<module>../../media/graphics/ImageCacheLazyJ2MEJavaLibraryMiniScriptM</module>-->
+        <!--        <module>../../media/graphics/ImageCacheOpenGLESJavaLibraryMiniScriptM</module>-->
+        <module>../../media/graphics/LazyGameResourceNoneJavaLibraryMiniScriptM</module>
+
+<!-- in GameJ2MELibraryPOM <module>../../../graphics/opengl/OpenGLNoneJavaLibraryMiniScriptM</module>-->
+
+        <!--
+                <module>../../../graphics/opengl/OpenGLESJavaLibraryMiniScriptM</module>
+        -->
+
+<!-- in GameJ2MELibraryPOM <module>../../input/JSEGyroSensorJavaLibraryMiniScriptM</module>-->
+        <!--        
+                <module>../../ProgressJ2MEJavaLibraryMiniScriptM</module>
+        -->
+        <!--        
+                //At some point the GameInput libraries were here
+        -->
+        
+        <!--
+        ../../
+        <module>../../../../workminiscript/j2me/media/graphics/FormJMEJavaLibraryMiniScriptM</module>
+        -->
+        <!--
+        ../../
+        <module>../../../../workminiscript/j2me/media/graphics/FormJSEJavaLibraryMiniScriptM</module>
+        -->
+
+        <!--<module>../../media/sound/J2SEMediaMIDPMinimalJavaLibraryMiniScriptM</module>-->
+<!--        <module>../../media/sound/NotDeviceSpecificMIDP2JavaLibraryMiniScriptM</module>-->
+        <!--<module>../../media/sound/MediaMIDP2ForHTMLJavaLibraryMiniScriptM</module>-->
+
+        <!--
+                <module>../../../../workminiscript/j2me/ScreenCaptureAndroidJavaLibraryMiniScriptM</module>
+        -->
+    </modules>
+
+</project>
+

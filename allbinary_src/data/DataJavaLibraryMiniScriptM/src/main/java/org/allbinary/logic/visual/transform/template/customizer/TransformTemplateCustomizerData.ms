@@ -1,0 +1,67 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.transform.template.customizer
+// jclass TransformTemplateCustomizerData extends Object
+TransformTemplateCustomizerData__sinit = 0
+TransformTemplateCustomizerData__sv_NAME = 0
+TransformTemplateCustomizerData__sget_NAME = function()
+    TransformTemplateCustomizerData__clinit()
+    return TransformTemplateCustomizerData__sv_NAME
+    return 0
+end function
+TransformTemplateCustomizerData__sset_NAME = function(v)
+    TransformTemplateCustomizerData__clinit()
+    globals.TransformTemplateCustomizerData__sv_NAME = v
+    return v
+    return 0
+end function
+TransformTemplateCustomizerData__clinit = function()
+    if (TransformTemplateCustomizerData__sinit != 0) then
+        return 0
+    end if
+    globals.TransformTemplateCustomizerData__sinit = 1
+    Object__clinit()
+    globals.TransformTemplateCustomizerData__sv_NAME = jr_str(jr_lit("jls_c2c684e8cfc9be68"))
+    return 0
+    return 0
+end function
+TransformTemplateCustomizerData__initFields = function(this)
+    return 0
+    return 0
+end function
+TransformTemplateCustomizerData__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    TransformTemplateCustomizerData__initFields(this)
+    return 0
+    return 0
+end function
+TransformTemplateCustomizerData__new_0 = function()
+    this = 0
+    TransformTemplateCustomizerData__clinit()
+    this = jnew(jcid_TransformTemplateCustomizerData, jsize_TransformTemplateCustomizerData)
+    TransformTemplateCustomizerData__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_c2c684e8cfc9be68"] = [84, 69, 77, 80, 76, 65, 84, 69, 95, 67, 85, 83, 84, 79, 77, 73, 90, 69, 82, 95, 78, 65, 77, 69]
+

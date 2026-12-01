@@ -1,0 +1,68 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer
+// jclass LayerPlacementType extends Object
+// jfield LayerPlacementType type
+LayerPlacementType__sinit = 0
+LayerPlacementType__clinit = function()
+    if (LayerPlacementType__sinit != 0) then
+        return 0
+    end if
+    globals.LayerPlacementType__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end function
+LayerPlacementType__initFields = function(this)
+    return 0
+    return 0
+end function
+LayerPlacementType__init_1 = function(this, p_type)
+    l_type = 0
+    l_type = p_type
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    LayerPlacementType__initFields(this)
+    LayerPlacementType__uset_type(this, l_type)
+    return 0
+    return 0
+end function
+LayerPlacementType__new_1 = function(p_type)
+    this = 0
+    LayerPlacementType__clinit()
+    this = jnew(jcid_LayerPlacementType, jsize_LayerPlacementType)
+    LayerPlacementType__init_1(this, p_type)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+LayerPlacementType__m_getType_0 = function(this)
+    return LayerPlacementType__uget_type(this)
+    return 0
+    return 0
+end function
+LayerPlacementType__m_setType_1__pI = function(this, p_type)
+    l_type = 0
+    l_type = p_type
+    LayerPlacementType__uset_type(this, l_type)
+    return 0
+    return 0
+end function
+

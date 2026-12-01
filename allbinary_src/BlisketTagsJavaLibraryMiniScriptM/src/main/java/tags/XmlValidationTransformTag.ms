@@ -1,0 +1,143 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage tags
+// jclass XmlValidationTransformTag extends TransformTag
+// jfield XmlValidationTransformTag logUtil
+XmlValidationTransformTag__sinit = 0
+XmlValidationTransformTag__clinit = function()
+    if (XmlValidationTransformTag__sinit != 0) then
+        return 0
+    end if
+    globals.XmlValidationTransformTag__sinit = 1
+    TransformTag__clinit()
+    return 0
+    return 0
+end function
+XmlValidationTransformTag__initFields = function(this)
+    XmlValidationTransformTag__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+XmlValidationTransformTag__init_0 = function(this)
+    TransformTag__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    XmlValidationTransformTag__initFields(this)
+    return 0
+    return 0
+end function
+XmlValidationTransformTag__new_0 = function()
+    this = 0
+    XmlValidationTransformTag__clinit()
+    this = jnew(jcid_XmlValidationTransformTag, jsize_XmlValidationTransformTag)
+    XmlValidationTransformTag__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+XmlValidationTransformTag__m_isValid_0 = function(this)
+    l_helperClass = 0
+    l_method = 0
+    l_result = 0
+    l_e = 0
+    while 1
+        l_helperClass = jr_classNameOf(jm_getHelper_0(this))
+        if (jexc != 0) then
+            break
+        end if
+        l_method = jm_getMethod_2__hSN(l_helperClass, jgetf_IS_VALID(XmlValidationTransformTag__uget_commonStrings(this)), 0)
+        if (jexc != 0) then
+            break
+        end if
+        l_result = jm_invoke_2__hUN(l_method, jm_getHelper_0(this), 0)
+        if (jexc != 0) then
+            break
+        end if
+        return jm_booleanValue_0(l_result)
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_SQLTAGSERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_put_4__hSOSU(XmlValidationTransformTag__uget_logUtil(this), jgetf_EXCEPTION(XmlValidationTransformTag__uget_commonStrings(this)), this, jgetf_IS_VALID(XmlValidationTransformTag__uget_commonStrings(this)), l_e)
+            if (jexc != 0) then
+                return 0
+            end if
+        end if
+        jthrow(l_e)
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+XmlValidationTransformTag__m_doStartTag_0 = function(this)
+    l_e = 0
+    while 1
+        jm_setHelper_0(this)
+        if (jexc != 0) then
+            break
+        end if
+        if (jm_isValid_0(this) != 0) then
+            TransformTag__m_doStartTag_0(this)
+            if (jexc != 0) then
+                break
+            end if
+            return XmlValidationTransformTag__uget_EVAL_BODY_INCLUDE(this)
+        else
+            TransformTag__m_doStartTag_0(this)
+            if (jexc != 0) then
+                break
+            end if
+            return XmlValidationTransformTag__uget_SKIP_BODY(this)
+        end if
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_LicensingException)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        AbResponseHandler__s_sendJspTagLicensingRedirect_2__hUU(XmlValidationTransformTag__uget_pageContext(this), l_e)
+        if (jexc != 0) then
+            return 0
+        end if
+        return XmlValidationTransformTag__uget_SKIP_BODY(this)
+    else if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        AbResponseHandler__s_sendJspTagRedirect_2__hUU(XmlValidationTransformTag__uget_pageContext(this), l_e)
+        if (jexc != 0) then
+            return 0
+        end if
+        return XmlValidationTransformTag__uget_SKIP_BODY(this)
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+

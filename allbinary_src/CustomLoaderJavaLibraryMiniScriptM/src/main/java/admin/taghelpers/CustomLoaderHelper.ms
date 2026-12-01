@@ -1,0 +1,140 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage admin.taghelpers
+// jclass CustomLoaderHelper extends Object
+// jfield CustomLoaderHelper logUtil commonStrings
+CustomLoaderHelper__sinit = 0
+CustomLoaderHelper__clinit = function()
+    if (CustomLoaderHelper__sinit != 0) then
+        return 0
+    end if
+    globals.CustomLoaderHelper__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end function
+CustomLoaderHelper__initFields = function(this)
+    CustomLoaderHelper__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    CustomLoaderHelper__uset_commonStrings(this, CommonStrings__s_getInstance_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+CustomLoaderHelper__init_2 = function(this, p_hashMap, p_pageContext)
+    l_hashMap = 0
+    l_pageContext = 0
+    l_hashMap = p_hashMap
+    l_pageContext = p_pageContext
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    CustomLoaderHelper__initFields(this)
+    return 0
+    return 0
+end function
+CustomLoaderHelper__new_2 = function(p_hashMap, p_pageContext)
+    this = 0
+    CustomLoaderHelper__clinit()
+    this = jnew(jcid_CustomLoaderHelper, jsize_CustomLoaderHelper)
+    CustomLoaderHelper__init_2(this, p_hashMap, p_pageContext)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+CustomLoaderHelper__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    CustomLoaderHelper__initFields(this)
+    return 0
+    return 0
+end function
+CustomLoaderHelper__new_0 = function()
+    this = 0
+    CustomLoaderHelper__clinit()
+    this = jnew(jcid_CustomLoaderHelper, jsize_CustomLoaderHelper)
+    CustomLoaderHelper__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+CustomLoaderHelper__m_getWebappPath_0 = function(this)
+    l_e = 0
+    while 1
+        return URLGLOBALS__s_getWebappPath_0()
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        return 0
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+CustomLoaderHelper__m_setWebappPath_1__pS = function(this, p_path)
+    l_path = 0
+    l_urlGlobals = 0
+    l_e = 0
+    l_path = p_path
+    while 1
+        l_urlGlobals = AppUrlGlobals__new_0()
+        if (jexc != 0) then
+            break
+        end if
+        jm_setWebappPath_1__hS(l_urlGlobals, l_path)
+        if (jexc != 0) then
+            break
+        end if
+        URLGLOBALS__s_init_1__hO(l_urlGlobals)
+        if (jexc != 0) then
+            break
+        end if
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_put_4__hSOSU(CustomLoaderHelper__uget_logUtil(this), jgetf_EXCEPTION(CustomLoaderHelper__uget_commonStrings(this)), this, jr_str(jr_lit("jls_dafe6a938b229573")), l_e)
+            if (jexc != 0) then
+                return 0
+            end if
+        end if
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_dafe6a938b229573"] = [115, 101, 116, 87, 101, 98, 97, 112, 112, 80, 97, 116, 104, 40, 41]
+

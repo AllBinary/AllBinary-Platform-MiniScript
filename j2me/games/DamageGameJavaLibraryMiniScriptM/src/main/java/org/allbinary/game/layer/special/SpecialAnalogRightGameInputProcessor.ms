@@ -1,0 +1,68 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.layer.special
+// jclass SpecialAnalogRightGameInputProcessor extends SpecialGameInputProcessor
+SpecialAnalogRightGameInputProcessor__sinit = 0
+SpecialAnalogRightGameInputProcessor__clinit = function()
+    if (SpecialAnalogRightGameInputProcessor__sinit != 0) then
+        return 0
+    end if
+    globals.SpecialAnalogRightGameInputProcessor__sinit = 1
+    SpecialGameInputProcessor__clinit()
+    return 0
+    return 0
+end function
+SpecialAnalogRightGameInputProcessor__initFields = function(this)
+    return 0
+    return 0
+end function
+SpecialAnalogRightGameInputProcessor__init_1 = function(this, p_collidableDestroyableDamageableLayer)
+    l_collidableDestroyableDamageableLayer = 0
+    l_collidableDestroyableDamageableLayer = p_collidableDestroyableDamageableLayer
+    SpecialGameInputProcessor__init_1(this, l_collidableDestroyableDamageableLayer)
+    if (jexc != 0) then
+        return 0
+    end if
+    SpecialAnalogRightGameInputProcessor__initFields(this)
+    return 0
+    return 0
+end function
+SpecialAnalogRightGameInputProcessor__new_1 = function(p_collidableDestroyableDamageableLayer)
+    this = 0
+    SpecialAnalogRightGameInputProcessor__clinit()
+    this = jnew(jcid_SpecialAnalogRightGameInputProcessor, jsize_SpecialAnalogRightGameInputProcessor)
+    SpecialAnalogRightGameInputProcessor__init_1(this, p_collidableDestroyableDamageableLayer)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+SpecialAnalogRightGameInputProcessor__m_processAnalog_3__pOOI = function(this, p_allbinaryLayerManager, p_gameKeyEvent, p_xAnalogValue)
+    l_allbinaryLayerManager = 0
+    l_gameKeyEvent = 0
+    l_xAnalogValue = 0
+    l_allbinaryLayerManager = p_allbinaryLayerManager
+    l_gameKeyEvent = p_gameKeyEvent
+    l_xAnalogValue = p_xAnalogValue
+    jm_rightAnalog_1__hI(SpecialAnalogRightGameInputProcessor__uget_collidableDestroyableDamageableLayer(this), l_xAnalogValue)
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+

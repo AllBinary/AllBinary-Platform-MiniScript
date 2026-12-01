@@ -1,0 +1,78 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2006 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.game.input
+// jclass SelectAdvancedRTSLayerVisitorFactory extends Object implements SelectRTSLayerVisitorFactoryInterface
+SelectAdvancedRTSLayerVisitorFactory__sinit = 0
+SelectAdvancedRTSLayerVisitorFactory__sv_instance = 0
+SelectAdvancedRTSLayerVisitorFactory__sget_instance = function()
+    SelectAdvancedRTSLayerVisitorFactory__clinit()
+    return SelectAdvancedRTSLayerVisitorFactory__sv_instance
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__sset_instance = function(v)
+    SelectAdvancedRTSLayerVisitorFactory__clinit()
+    globals.SelectAdvancedRTSLayerVisitorFactory__sv_instance = v
+    return v
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__clinit = function()
+    if (SelectAdvancedRTSLayerVisitorFactory__sinit != 0) then
+        return 0
+    end if
+    globals.SelectAdvancedRTSLayerVisitorFactory__sinit = 1
+    Object__clinit()
+    globals.SelectAdvancedRTSLayerVisitorFactory__sv_instance = SelectAdvancedRTSLayerVisitorFactory__new_0()
+    return 0
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__initFields = function(this)
+    return 0
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__s_getInstance_0 = function()
+    SelectAdvancedRTSLayerVisitorFactory__clinit()
+    return SelectAdvancedRTSLayerVisitorFactory__sget_instance()
+    return 0
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    SelectAdvancedRTSLayerVisitorFactory__initFields(this)
+    return 0
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__new_0 = function()
+    this = 0
+    SelectAdvancedRTSLayerVisitorFactory__clinit()
+    this = jnew(jcid_SelectAdvancedRTSLayerVisitorFactory, jsize_SelectAdvancedRTSLayerVisitorFactory)
+    SelectAdvancedRTSLayerVisitorFactory__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+SelectAdvancedRTSLayerVisitorFactory__m_create_1__pO = function(this, p_selectedRTSLayersPlayerGameInput)
+    l_selectedRTSLayersPlayerGameInput = 0
+    l_selectedRTSLayersPlayerGameInput = p_selectedRTSLayersPlayerGameInput
+    return SelectAdvancedRTSLayerVisitor__new_1(l_selectedRTSLayersPlayerGameInput)
+    return 0
+    return 0
+end function
+

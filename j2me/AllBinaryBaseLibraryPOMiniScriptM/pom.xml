@@ -1,0 +1,88 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>AllBinaryBaseLibraryPOMMiniScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>AllBinaryBaseLibraryPOMMiniScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <module>../CommonJavaLibraryMiniScriptM</module>
+        <module>../TempBaseJavaLibraryMiniScriptM</module>
+        
+        <module>../../allbinary_src/LogMiniScriptM</module>
+        <module>../../allbinary_src/allbinary_src_designpatterns_srcMiniScriptM</module>
+        <module>../../allbinary_src/data/BaseDataJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/cache/BaseCacheJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/logic/BasePreloaderJ2MEJavaLibraryMiniScriptM</module>
+
+        <module>../ExceptionHTMLJavaLibraryMiniScriptM</module>
+        <module>../J2MEExceptionLibraryMiniScriptM</module>
+        <module>../../allbinary_src/J2SEExceptionLibraryMiniScriptM</module>
+        <module>../J2MEUtilJavaLibraryMiniScriptM</module>
+        <module>../J2MEColorJavaLibraryMiniScriptM</module>
+        <module>../EventJ2MELibraryMiniScriptM</module>
+
+        <module>../../allbinary_src/LogNoPlatformJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/LogJ2MEJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/LogJ2SEJavaLibraryMiniScriptM</module>
+        <!--<module>../../allbinary_src/LogAndroidJavaLibraryMiniScriptM</module>-->
+        <module>../logging/LoggingNoneMiniScriptM</module>
+        <module>../logging/LoggingJ2MEAllMiniScriptM</module>
+        <module>../logging/LoggingJ2MEExceptionMiniScriptM</module>
+        <!--<module>../logging/LoggingAndroidAllMiniScriptM</module>-->
+        <!--
+        //While it is a possible dependency option it really does not fit here
+        //as such it is actually build in the final POM builds instead
+        <module>../logging/LoggingRemoteExceptionMiniScriptM</module>  
+        -->
+        
+        <module>../J2MEWindowingJavaLibraryMiniScriptM</module>
+        
+        <module>../lib/BaseMathLibraryMiniScriptM</module>
+        <module>../lib/BasicMathLibraryMiniScriptM</module>
+        
+        <module>../../allbinary_src/ThreadLibraryMiniScriptM</module>
+        <!--<module>../../allbinary_src/ThreadHTMLLibraryMiniScriptM</module>-->
+        <module>../../replace_these_stub_projects/allbinary_src/NoneOnlyJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/ThreadJ2MELibraryMiniScriptM</module>
+        <module>../time/TimeJavaLibraryMiniScriptM</module>
+
+        <module>../statistics/ApplicationStatisticsJ2SELibraryMiniScriptM</module>
+        <module>../statistics/ApplicationStatisticsJ2MELibraryMiniScriptM</module>
+        <module>../statistics/ApplicationStatisticsJavaLibraryMiniScriptM</module>
+
+        <module>../../allbinary_src/logging/BasicLogConfigTypeJavaLibraryMiniScriptM</module>
+        <module>../../allbinary_src/logging/LogConfigTypeGameClientJavaLibraryMiniScriptM</module>
+
+        <module>../../allbinary_src/hardware/HardwareLibraryPOMiniScriptM</module>
+
+        <module>../lib/TrigBaseLibraryMiniScriptM</module>
+
+    </modules>
+
+</project>
+

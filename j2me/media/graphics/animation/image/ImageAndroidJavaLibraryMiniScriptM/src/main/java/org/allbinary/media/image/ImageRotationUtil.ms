@@ -1,0 +1,135 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.image
+// jclass ImageRotationUtil extends Object
+// jfield ImageRotationUtil matrix anchor
+ImageRotationUtil__sinit = 0
+ImageRotationUtil__sv_instance = 0
+ImageRotationUtil__sget_instance = function()
+    ImageRotationUtil__clinit()
+    return ImageRotationUtil__sv_instance
+    return 0
+end function
+ImageRotationUtil__sset_instance = function(v)
+    ImageRotationUtil__clinit()
+    globals.ImageRotationUtil__sv_instance = v
+    return v
+    return 0
+end function
+ImageRotationUtil__clinit = function()
+    if (ImageRotationUtil__sinit != 0) then
+        return 0
+    end if
+    globals.ImageRotationUtil__sinit = 1
+    Object__clinit()
+    globals.ImageRotationUtil__sv_instance = ImageRotationUtil__new_0()
+    return 0
+    return 0
+end function
+ImageRotationUtil__initFields = function(this)
+    ImageRotationUtil__uset_matrix(this, Matrix__new_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    ImageRotationUtil__uset_anchor(this, Anchor__sget_TOP_LEFT())
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+ImageRotationUtil__s_getInstance_0 = function()
+    ImageRotationUtil__clinit()
+    return ImageRotationUtil__sget_instance()
+    return 0
+    return 0
+end function
+ImageRotationUtil__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    ImageRotationUtil__initFields(this)
+    return 0
+    return 0
+end function
+ImageRotationUtil__new_0 = function()
+    this = 0
+    ImageRotationUtil__clinit()
+    this = jnew(jcid_ImageRotationUtil, jsize_ImageRotationUtil)
+    ImageRotationUtil__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+ImageRotationUtil__m_createRotatedImage_2__pOI = function(this, p_originalImage, p_rotationInDegrees)
+    l_originalImage = 0
+    l_rotationInDegrees = 0
+    l_image = 0
+    l_bitmap = 0
+    l_width = 0
+    l_height = 0
+    l_canvas = 0
+    l_originalImage = p_originalImage
+    l_rotationInDegrees = p_rotationInDegrees
+    l_image = jm_createImageWH_2__hII(ImageCreationUtil__s_getInstance_0(), jm_getWidth_0(l_originalImage), jm_getHeight_0(l_originalImage))
+    if (jexc != 0) then
+        return 0
+    end if
+    if (jm_isMutable_0(l_image) != 0) then
+        l_bitmap = jm_getBitmap_0((l_image))
+        if (jexc != 0) then
+            return 0
+        end if
+        l_width = jm_getWidth_0(l_bitmap)
+        if (jexc != 0) then
+            return 0
+        end if
+        l_height = jm_getHeight_0(l_bitmap)
+        if (jexc != 0) then
+            return 0
+        end if
+        jm_setRotate_3__hDDD(ImageRotationUtil__uget_matrix(this), jr_f32(l_rotationInDegrees), jr_f32((jishr(l_width, 1))), jr_f32((jishr(l_height, 1))))
+        if (jexc != 0) then
+            return 0
+        end if
+        l_canvas = jm_getCanvas_0((l_image))
+        if (jexc != 0) then
+            return 0
+        end if
+        jm_concat_1__hO(l_canvas, ImageRotationUtil__uget_matrix(this))
+        if (jexc != 0) then
+            return 0
+        end if
+        jm_drawImage_4__hOIII(jm_getGraphics_0(l_image), l_originalImage, 0, 0, ImageRotationUtil__uget_anchor(this))
+        if (jexc != 0) then
+            return 0
+        end if
+        return l_image
+    else
+        jthrow(Exception__new_1(jr_str(jr_lit("jls_dea9fd9f3fc99b3a"))))
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    return 0
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_dea9fd9f3fc99b3a"] = [78, 111, 116, 32, 77, 117, 116, 97, 98, 108, 101]
+

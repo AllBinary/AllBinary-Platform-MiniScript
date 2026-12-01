@@ -1,0 +1,91 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.communication.log
+// jclass LogFactory extends Object
+LogFactory__sinit = 0
+LogFactory__clinit = function()
+    if (LogFactory__sinit != 0) then
+        return 0
+    end if
+    globals.LogFactory__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end function
+LogFactory__initFields = function(this)
+    return 0
+    return 0
+end function
+LogFactory__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return LogFactory__initFields(this)
+    return 0
+end function
+LogFactory__new_0 = function()
+    this = 0
+    LogFactory__clinit()
+    this = jnew(jcid_LogFactory, jsize_LogFactory)
+    LogFactory__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+LogFactory__s_getInstance_4__pSOSO = function(p_specialMessage, p_anyType, p_functionName, p_exception)
+    l_specialMessage = 0
+    l_anyType = 0
+    l_functionName = 0
+    l_exception = 0
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    l_exception = p_exception
+    return Log__new_4(l_specialMessage, l_anyType, l_functionName, l_exception)
+    return 0
+    return 0
+end function
+LogFactory__s_getInstanceF_3__pSOS = function(p_specialMessage, p_anyType, p_functionName)
+    l_specialMessage = 0
+    l_anyType = 0
+    l_functionName = 0
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_anyType = p_anyType
+    l_functionName = p_functionName
+    return 0
+    return 0
+    return 0
+end function
+LogFactory__s_getInstanceSE_4__pSSSO = function(p_specialMessage, p_className, p_functionName, p_exception)
+    l_specialMessage = 0
+    l_className = 0
+    l_functionName = 0
+    l_exception = 0
+    LogFactory__clinit()
+    l_specialMessage = p_specialMessage
+    l_className = p_className
+    l_functionName = p_functionName
+    l_exception = p_exception
+    return LogFactory__s_getInstance_4__hSSSO(l_specialMessage, l_className, l_functionName, l_exception)
+    return 0
+    return 0
+end function
+

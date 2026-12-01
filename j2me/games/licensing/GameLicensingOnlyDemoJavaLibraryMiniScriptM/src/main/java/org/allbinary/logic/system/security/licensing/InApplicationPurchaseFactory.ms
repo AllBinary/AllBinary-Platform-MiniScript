@@ -1,0 +1,136 @@
+//
+// * 
+// * To change this license header, choose License Headers in Project Properties. 
+// * To change this template file, choose Tools | Templates 
+// * and open the template in the editor.  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.system.security.licensing
+// jclass InApplicationPurchaseFactory extends Object
+InApplicationPurchaseFactory__sinit = 0
+InApplicationPurchaseFactory__sv_instance = 0
+InApplicationPurchaseFactory__sget_instance = function()
+    InApplicationPurchaseFactory__clinit()
+    return InApplicationPurchaseFactory__sv_instance
+    return 0
+end function
+InApplicationPurchaseFactory__sset_instance = function(v)
+    InApplicationPurchaseFactory__clinit()
+    globals.InApplicationPurchaseFactory__sv_instance = v
+    return v
+    return 0
+end function
+InApplicationPurchaseFactory__clinit = function()
+    if (InApplicationPurchaseFactory__sinit != 0) then
+        return 0
+    end if
+    globals.InApplicationPurchaseFactory__sinit = 1
+    Object__clinit()
+    globals.InApplicationPurchaseFactory__sv_instance = InApplicationPurchaseFactory__new_0()
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__initFields = function(this)
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__s_getInstance_0 = function()
+    InApplicationPurchaseFactory__clinit()
+    return InApplicationPurchaseFactory__sget_instance()
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    InApplicationPurchaseFactory__initFields(this)
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__new_0 = function()
+    this = 0
+    InApplicationPurchaseFactory__clinit()
+    this = jnew(jcid_InApplicationPurchaseFactory, jsize_InApplicationPurchaseFactory)
+    InApplicationPurchaseFactory__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+InApplicationPurchaseFactory__m_init_2__pOO = function(this, p_anyType, p_stateObject)
+    l_anyType = 0
+    l_stateObject = 0
+    l_anyType = p_anyType
+    l_stateObject = p_stateObject
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_onCreate_2__pOO = function(this, p_anyType, p_stateObject)
+    l_anyType = 0
+    l_stateObject = 0
+    l_anyType = p_anyType
+    l_stateObject = p_stateObject
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_onStart_0 = function(this)
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_onResult_3__pIIO = function(this, p_requestCode, p_resultCode, p_data)
+    l_requestCode = 0
+    l_resultCode = 0
+    l_data = 0
+    l_requestCode = p_requestCode
+    l_resultCode = p_resultCode
+    l_data = p_data
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_onSaveState_1__pO = function(this, p_anyType)
+    l_anyType = 0
+    l_anyType = p_anyType
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_onStop_0 = function(this)
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_onDestroy_0 = function(this)
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_purchase_1__pO = function(this, p_lockableFeature)
+    l_lockableFeature = 0
+    l_lockableFeature = p_lockableFeature
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_isPurchased_1__pO = function(this, p_lockableFeature)
+    l_lockableFeature = 0
+    l_lockableFeature = p_lockableFeature
+    return 0
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_add_1__pO = function(this, p_lockableFeature)
+    l_lockableFeature = 0
+    l_lockableFeature = p_lockableFeature
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_getUserName_0 = function(this)
+    return jgetf_EMPTY_STRING(StringUtil__s_getInstance_0())
+    return 0
+    return 0
+end function
+InApplicationPurchaseFactory__m_isEnabled_0 = function(this)
+    return 0
+    return 0
+    return 0
+end function
+

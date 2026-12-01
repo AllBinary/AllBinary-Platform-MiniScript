@@ -1,0 +1,75 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.logic.visual.dhtml.html.head.meta
+// jclass HtmlMetaAttributeData extends Object
+// jfield HtmlMetaAttributeData id name
+HtmlMetaAttributeData__sinit = 0
+HtmlMetaAttributeData__clinit = function()
+    if (HtmlMetaAttributeData__sinit != 0) then
+        return 0
+    end if
+    globals.HtmlMetaAttributeData__sinit = 1
+    Object__clinit()
+    return 0
+    return 0
+end function
+HtmlMetaAttributeData__initFields = function(this)
+    return 0
+    return 0
+end function
+HtmlMetaAttributeData__init_2 = function(this, p_id, p_value)
+    l_id = 0
+    l_value = 0
+    l_id = p_id
+    l_value = p_value
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    HtmlMetaAttributeData__initFields(this)
+    HtmlMetaAttributeData__uset_name(this, l_value)
+    HtmlMetaAttributeData__uset_id(this, l_id)
+    return 0
+    return 0
+end function
+HtmlMetaAttributeData__new_2 = function(p_id, p_value)
+    this = 0
+    HtmlMetaAttributeData__clinit()
+    this = jnew(jcid_HtmlMetaAttributeData, jsize_HtmlMetaAttributeData)
+    HtmlMetaAttributeData__init_2(this, p_id, p_value)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+HtmlMetaAttributeData__m_equals_1__pO = function(this, p_htmlMetaAttributeData)
+    l_htmlMetaAttributeData = 0
+    l_htmlMetaAttributeData = p_htmlMetaAttributeData
+    if ((jgetf_id(l_htmlMetaAttributeData) == HtmlMetaAttributeData__uget_id(this)) != 0) then
+        return 1
+    else
+        return 0
+    end if
+    return 0
+    return 0
+end function
+HtmlMetaAttributeData__m_toString_0 = function(this)
+    return HtmlMetaAttributeData__uget_name(this)
+    return 0
+    return 0
+end function
+

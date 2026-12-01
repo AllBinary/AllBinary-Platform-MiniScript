@@ -1,0 +1,61 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary</groupId>
+    <artifactId>InputAutomationToolsMiniScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>InputAutomationToolsMiniScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <properties>
+        <buildLabel>${project.version}</buildLabel>
+        <assemblyPluginVersion>2.2-beta-1</assemblyPluginVersion>
+    </properties>
+
+    <modules>
+        <!--
+        <module>../AllBinaryCoreJavaLibraryMiniScriptM</module>        
+        -->
+
+        <module>../../replace_these_stub_projects/osgi/YourOSGIComponentLibraryMiniScriptM</module>
+        <module>../../allbinary_src/AllBinaryOSGIJavaLibraryMiniScriptM</module>
+
+        <module>../../graphics/ColorJavaLibraryMiniScriptM</module>
+        <module>../../graphics/ImageJavaLibraryMiniScriptM</module>
+        <module>../../graphics/ImageComparisonJavaLibraryMiniScriptM</module>
+        <module>../../graphics/AdvancedImageJ2SEJavaLibraryMiniScriptM</module>
+        
+        <module>../InputAutomationModuleJavaLibraryMiniScriptM</module>
+        
+        <module>../InputAutomationActionScriptJavaLibraryMiniScriptM</module>
+        <module>../InputAutomationGenericModuleJavaLibraryMiniScriptM</module>
+        <module>../InputAutomationGeneric2ModuleJavaLibraryMiniScriptM</module>
+
+        <module>../../allbinary_src/HelpJavaLibraryMiniScriptM</module>
+        <module>../InputAutomationJavaLibraryMiniScriptM</module>
+
+        <module>../InputAutomationJavaApplicationMiniScriptM</module>
+        
+        <module>../../game/InputAutomationGameModulesJavaLibraryMiniScriptM</module>
+        
+        <module>../AllBinaryCoreJavaLibraryMiniScriptM</module>
+    </modules>
+
+</project>
+

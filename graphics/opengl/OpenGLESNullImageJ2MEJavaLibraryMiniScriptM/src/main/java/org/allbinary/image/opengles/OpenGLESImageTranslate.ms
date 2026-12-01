@@ -1,0 +1,90 @@
+//
+// * 
+// * AllBinary Open License Version 1 
+// * Copyright (c) 2025 AllBinary 
+// *  
+// * By agreeing to this license you and any business entity you represent are 
+// * legally bound to the AllBinary Open License Version 1 legal agreement. 
+// *  
+// * You may obtain the AllBinary Open License Version 1 legal agreement from 
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository. 
+// *  
+// * Created By: Travis Berthelot 
+// *   
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.image.opengles
+// jclass OpenGLESImageTranslate extends Object
+OpenGLESImageTranslate__sinit = 0
+OpenGLESImageTranslate__sv_instance = 0
+OpenGLESImageTranslate__sget_instance = function()
+    OpenGLESImageTranslate__clinit()
+    return OpenGLESImageTranslate__sv_instance
+    return 0
+end function
+OpenGLESImageTranslate__sset_instance = function(v)
+    OpenGLESImageTranslate__clinit()
+    globals.OpenGLESImageTranslate__sv_instance = v
+    return v
+    return 0
+end function
+OpenGLESImageTranslate__clinit = function()
+    if (OpenGLESImageTranslate__sinit != 0) then
+        return 0
+    end if
+    globals.OpenGLESImageTranslate__sinit = 1
+    Object__clinit()
+    globals.OpenGLESImageTranslate__sv_instance = OpenGLESImageTranslate__new_0()
+    return 0
+    return 0
+end function
+OpenGLESImageTranslate__initFields = function(this)
+    return 0
+    return 0
+end function
+OpenGLESImageTranslate__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return OpenGLESImageTranslate__initFields(this)
+    return 0
+end function
+OpenGLESImageTranslate__new_0 = function()
+    this = 0
+    OpenGLESImageTranslate__clinit()
+    this = jnew(jcid_OpenGLESImageTranslate, jsize_OpenGLESImageTranslate)
+    OpenGLESImageTranslate__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+OpenGLESImageTranslate__s_getInstance_0 = function()
+    OpenGLESImageTranslate__clinit()
+    return OpenGLESImageTranslate__sget_instance()
+    return 0
+    return 0
+end function
+OpenGLESImageTranslate__m_translate_4__pOODD = function(this, p_gl, p_openGLESImage, p_x, p_y)
+    l_gl = 0
+    l_openGLESImage = 0
+    l_x = 0
+    l_y = 0
+    l_gl = p_gl
+    l_openGLESImage = p_openGLESImage
+    l_x = p_x
+    l_y = p_y
+    return 0
+    return 0
+end function
+OpenGLESImageTranslate__m_translate2_2__pOO = function(this, p_gl, p_openGLESImage)
+    l_gl = 0
+    l_openGLESImage = 0
+    l_gl = p_gl
+    l_openGLESImage = p_openGLESImage
+    return 0
+    return 0
+end function
+

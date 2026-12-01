@@ -1,0 +1,106 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage org.allbinary.media.graphics.geography.map
+// jclass ColorFromEventUtil extends Object
+// jfield ColorFromEventUtil YELLOW COLOR_INT
+ColorFromEventUtil__sinit = 0
+ColorFromEventUtil__sv_instance = 0
+ColorFromEventUtil__sget_instance = function()
+    ColorFromEventUtil__clinit()
+    return ColorFromEventUtil__sv_instance
+    return 0
+end function
+ColorFromEventUtil__sset_instance = function(v)
+    ColorFromEventUtil__clinit()
+    globals.ColorFromEventUtil__sv_instance = v
+    return v
+    return 0
+end function
+ColorFromEventUtil__clinit = function()
+    if (ColorFromEventUtil__sinit != 0) then
+        return 0
+    end if
+    globals.ColorFromEventUtil__sinit = 1
+    Object__clinit()
+    globals.ColorFromEventUtil__sv_instance = ColorFromEventUtil__new_0()
+    return 0
+    return 0
+end function
+ColorFromEventUtil__initFields = function(this)
+    ColorFromEventUtil__uset_YELLOW(this, jgetf_YELLOW(BasicColorFactory__s_getInstance_0()))
+    if (jexc != 0) then
+        return 0
+    end if
+    ColorFromEventUtil__uset_COLOR_INT(this, jm_intValue_0(ColorFromEventUtil__uget_YELLOW(this)))
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+ColorFromEventUtil__init_0 = function(this)
+    Object__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return ColorFromEventUtil__initFields(this)
+    return 0
+end function
+ColorFromEventUtil__new_0 = function()
+    this = 0
+    ColorFromEventUtil__clinit()
+    this = jnew(jcid_ColorFromEventUtil, jsize_ColorFromEventUtil)
+    ColorFromEventUtil__init_0(this)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+ColorFromEventUtil__s_getInstance_0 = function()
+    ColorFromEventUtil__clinit()
+    return ColorFromEventUtil__sget_instance()
+    return 0
+    return 0
+end function
+ColorFromEventUtil__m_getForegroundColor_1__pO = function(this, p_gameCanvasInterface)
+    l_gameCanvasInterface = 0
+    l_color = 0
+    l_geographicMapCompositeInterface = 0
+    l_geographicMapInterface = 0
+    l_foregroundBasicColor = 0
+    l_gameCanvasInterface = p_gameCanvasInterface
+    l_color = ColorFromEventUtil__uget_YELLOW(this)
+    l_geographicMapCompositeInterface = jm_getLayerManager_0(l_gameCanvasInterface)
+    if (jexc != 0) then
+        return 0
+    end if
+    l_geographicMapInterface = jr_aget(jm_getGeographicMapInterface_0(l_geographicMapCompositeInterface), 0)
+    if (jexc != 0) then
+        return 0
+    end if
+    if ((l_geographicMapInterface != 0) != 0) then
+        l_foregroundBasicColor = jm_getForegroundBasicColor_0(l_geographicMapInterface)
+        if (jexc != 0) then
+            return 0
+        end if
+        l_color = l_foregroundBasicColor
+    end if
+    return l_color
+    return 0
+    return 0
+end function
+

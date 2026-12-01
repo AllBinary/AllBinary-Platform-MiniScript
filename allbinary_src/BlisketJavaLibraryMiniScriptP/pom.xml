@@ -1,0 +1,147 @@
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/maven-v4_0_0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <groupId>org.allbinary.business</groupId>
+    <artifactId>BlisketJavaLibraryPMiniScript</artifactId>
+    <packaging>pom</packaging>
+    <!-- AllBinary Platform Version Start -->
+    <version>1.0.0-SNAPSHOT</version>
+    <!-- AllBinary Platform Version End -->
+
+    <name>BlisketJavaLibraryPMiniScript</name>
+    <url>http://www.allbinary.com/</url>
+    <distributionManagement>
+        <snapshotRepository>
+            <id>nexus-snapshots</id>
+            <name>AllBinary Snapshots Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/snapshots/</url>
+        </snapshotRepository>
+        <repository>
+            <id>nexus-releases</id>
+            <name>AllBinary Releases Nexus</name>
+            <url>https://nexus-allbinary.rhcloud.com/nexus/content/repositories/releases/</url>
+        </repository>
+    </distributionManagement>
+    
+    <dependencies>
+        <dependency>
+            <groupId>junit</groupId>
+            <artifactId>junit</artifactId>
+            <version>3.8.1</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
+    
+    <modules>
+
+        <!--
+        <module>../../j2me/AllBinaryJ2MELibraryMiniScriptP</module>
+        -->
+        <!--
+        <module>../data/DataJavaLibraryMiniScriptM</module>
+        -->
+
+        <module>../licensing/TestServiceClientInfoJavaLibraryMiniScriptM</module>        
+
+        <module>../data/DataTableInterfacesMiniScriptM</module>
+        
+        <module>../QueueJavaLibraryMiniScriptM</module>
+        
+        <!--
+        <module>../TokenizerJavaLibraryMiniScriptM</module>
+        -->
+
+        <module>../logging/LogConfigTypeFreeblisketJavaLibraryMiniScriptM</module>
+
+        <module>../JavaUtilLibraryMiniScriptM</module>
+        <module>../NullInitInfoJavaLibraryMiniScriptM</module>        
+        <module>../InitInfoJavaLibraryMiniScriptM</module>
+        <module>../PreLoaderHttpJavaLibraryMiniScriptM</module>
+        
+        <module>../TagsBaseJavaLibraryMiniScriptM</module>
+        <module>../CustomLoaderJavaLibraryMiniScriptM</module>
+        
+        <!--
+        <module>../logic/data/file/FileJ2SEJavaLibraryMiniScriptM</module>
+        <module>../logic/data/file/FileJavaLibraryMiniScriptM</module>
+        -->
+
+        <module>../data/SQLAllBinaryJavaLibraryMiniScriptM</module>
+
+        <!--
+        <module>../licensing/FileLicenseInitInfoJavaLibraryMiniScriptM</module>
+        -->
+
+        <module>../DocumentObjectModelJavaLibraryMiniScriptM</module>
+
+        <module>../VisualStyleJavaLibraryMiniScriptM</module>
+
+        <module>../ConfigurationJavaLibraryMiniScriptM</module>
+
+        <module>../VisualTransformBaseJavaLibraryMiniScriptM</module>
+
+        <module>../CategoryBaseJavaLibraryMiniScriptM</module>
+        <module>../CategoryJavaLibraryMiniScriptM</module>
+
+        <module>../UserJavaLibraryMiniScriptM</module>
+
+        <module>../PaymentGatewayBaseJavaLibraryMiniScriptM</module>
+
+        <module>../data/vo/EntitiesBlisketVOJavaLibraryMiniScriptM</module>
+        <module>../PaymentGatewayJavaLibraryMiniScriptM</module>
+        <module>../data/vo/EntitiesOrderHistoryVOJavaLibraryMiniScriptM</module>
+        <module>../data/vo/EntityPaymentGatewayVOJavaLibraryMiniScriptM</module>
+        <module>../data/vo/EntityStoreFrontVOJavaLibraryMiniScriptM</module>
+
+        <module>../data/EntitiesBlisketBaseInterfacesJavaLibraryMiniScriptM</module>
+        <module>../data/EntitiesBlisketBaseJavaLibraryMiniScriptM</module>
+        
+        <module>../data/EntitiesAdvertisementBaseJavaLibraryMiniScriptM</module>
+        <module>../data/EntityOrderHistoryJavaLibraryMiniScriptM</module>
+        <module>../data/EntityPaymentGatewayJavaLibraryMiniScriptM</module>
+        <module>../data/EntityVisualTransformJavaLibraryMiniScriptM</module>
+        <module>../data/EntityUserJavaLibraryMiniScriptM</module>
+        <module>../data/EntityWorkflowJavaLibraryMiniScriptM</module>
+
+        <module>../SMTPConfigurationJavaLibraryMiniScriptM</module>
+        <module>../SMTPBaseJavaLibraryMiniScriptM</module>
+
+        <module>../VisualTransformJavaLibraryMiniScriptM</module>
+
+        <module>../../replace_these_stub_projects/allbinary_src/YourRuntimeEnvironmentJavaLibraryMiniScriptM</module>
+        <module>../GatewayJavaLibraryMiniScriptM</module>
+        
+        <module>../WorkflowBaseJavaLibraryMiniScriptM</module>
+        <module>../WorkflowJavaLibraryMiniScriptM</module>
+
+        <module>../IdGeneratorUsingFilesJavaLibraryMiniScriptM</module>
+        <module>../BlisketPreVOJavaLibraryMiniScriptM</module>
+
+        <!-- 
+        EntitiesOrderHistoryVOJavaLibrary
+        UserJavaLibrary
+        -->
+        
+        <module>../BlisketVOJavaLibraryMiniScriptM</module>
+
+        <module>../UserCommerceJavaLibraryMiniScriptM</module>
+
+        <module>../CustomizerValidatorsJavaLibraryMiniScriptM</module>
+
+        <!-- 
+        AllBinaryCacheForShiftOneJavaLibrary
+        AllBinaryJSECacheJavaLibrary
+        ColorJavaLibrary
+        ImageJavaLibrary
+        -->
+        
+        <module>../logic/data/file/FileMediaJ2SEJavaLibraryMiniScriptM</module>
+        <module>../BlisketBaseJavaLibraryMiniScriptM</module>
+
+        <module>../logging/LoggingGAEAllMiniScriptM</module>
+        <module>../BlisketJavaLibraryMiniScriptM</module>
+        
+    </modules>
+
+</project>
+

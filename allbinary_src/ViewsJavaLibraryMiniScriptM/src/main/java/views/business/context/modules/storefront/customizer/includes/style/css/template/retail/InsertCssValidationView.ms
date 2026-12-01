@@ -1,0 +1,188 @@
+//
+// *
+// * AllBinary Open License Version 1
+// * Copyright (c) 2011 AllBinary
+// * 
+// * By agreeing to this license you and any business entity you represent are
+// * legally bound to the AllBinary Open License Version 1 legal agreement.
+// * 
+// * You may obtain the AllBinary Open License Version 1 legal agreement from
+// * AllBinary or the root directory of AllBinary's AllBinary Platform repository.
+// * 
+// * Created By: Travis Berthelot
+// *  
+// 
+// Generated Code Do Not Modify
+// jpackage views.business.context.modules.storefront.customizer.includes.style.css.template.retail
+// jclass InsertCssValidationView extends CssCustomizerView implements ValidationComponentInterface
+// jfield InsertCssValidationView logUtil
+InsertCssValidationView__sinit = 0
+InsertCssValidationView__clinit = function()
+    if (InsertCssValidationView__sinit != 0) then
+        return 0
+    end if
+    globals.InsertCssValidationView__sinit = 1
+    CssCustomizerView__clinit()
+    return 0
+    return 0
+end function
+InsertCssValidationView__initFields = function(this)
+    InsertCssValidationView__uset_logUtil(this, LogUtil__s_getInstance_0())
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+InsertCssValidationView__init_1 = function(this, p_transformInfoInterface)
+    l_transformInfoInterface = 0
+    l_requestHashMap = 0
+    l_transformInfoInterface = p_transformInfoInterface
+    CssCustomizerView__init_1(this, l_transformInfoInterface)
+    if (jexc != 0) then
+        return 0
+    end if
+    InsertCssValidationView__initFields(this)
+    l_requestHashMap = jm_toHashMap_0(NameSpaceRequestParams__new_1(jm_getPageContext_0(this)))
+    if (jexc != 0) then
+        return 0
+    end if
+    InsertCssValidationView__uset_styleValidationInterface(this, CssStyleValidation__new_1(l_requestHashMap))
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+InsertCssValidationView__new_1 = function(p_transformInfoInterface)
+    this = 0
+    InsertCssValidationView__clinit()
+    this = jnew(jcid_InsertCssValidationView, jsize_InsertCssValidationView)
+    InsertCssValidationView__init_1(this, p_transformInfoInterface)
+    if (jexc != 0) then
+        return 0
+    end if
+    return this
+    return 0
+end function
+InsertCssValidationView__m_toXmlDoc_0 = function(this)
+    return 0
+    return 0
+    return 0
+end function
+InsertCssValidationView__m_isValid_0 = function(this)
+    l_isValid = 0
+    l_e = 0
+    while 1
+        l_isValid = 1
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEW(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_putF_3__hSOS(InsertCssValidationView__uget_logUtil(this), jr_str(jr_lit("jls_62414c80922aa012")), this, jgetf_IS_VALID(InsertCssValidationView__uget_commonStrings(this)))
+            if (jexc != 0) then
+                break
+            end if
+        end if
+        if ((l_isValid == 1) != 0) then
+            jm_insert_2(CustomizerUtil__s_getInstance_0(), jm_getTransformInfoInterface_0(this), jr_strOf(InsertCssValidationView__uget_styleValidationInterface(this)))
+            if (jexc != 0) then
+                break
+            end if
+        end if
+        return l_isValid
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_put_4__hSOSU(InsertCssValidationView__uget_logUtil(this), jr_str(jr_lit("jls_3d7dc30b9b4abc2a")), this, jgetf_IS_VALID(InsertCssValidationView__uget_commonStrings(this)), l_e)
+            if (jexc != 0) then
+                return 0
+            end if
+        end if
+        return 0
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+InsertCssValidationView__m_validationInfo_0 = function(this)
+    l_stringBuffer = 0
+    l_e = 0
+    while 1
+        l_stringBuffer = StringMaker__new_0()
+        if (jexc != 0) then
+            break
+        end if
+        return jm_toString_0(l_stringBuffer)
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_VIEWERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_put_4__hSOSU(InsertCssValidationView__uget_logUtil(this), jr_str(jr_lit("jls_58b2ebb80fbccc5a")), this, jr_str(jr_lit("jls_1b8ca7cb41b8f223")), l_e)
+            if (jexc != 0) then
+                return 0
+            end if
+        end if
+        return jr_str(jr_lit("jls_cecfced3ac391c3b"))
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+InsertCssValidationView__m_toValidationInfoDoc_0 = function(this)
+    return 0
+    return 0
+    return 0
+end function
+InsertCssValidationView__m_toValidationInfoNode_1__pO = function(this, p_document)
+    l_document = 0
+    l_document = p_document
+    return 0
+    return 0
+    return 0
+end function
+InsertCssValidationView__m_view_0 = function(this)
+    l_e = 0
+    while 1
+        return jm_generate_2__hUO(StoreCustomizerComponentUtil__s_getInstance_0(), InsertCssValidationView__uget_abeClientInformation(this), jm_getTransformInfoInterface_0(this))
+        break
+    end while
+    if ((jexc != 0) and ((jr_catch(jcid_Exception)) != 0)) then
+        l_e = jexc
+        globals.jexc = 0
+        if (jm_contains_1__hU(LogConfigTypes__sget_LOGGING(), jgetf_TAGHELPERERROR(LogConfigTypeFactory__s_getInstance_0())) != 0) then
+            jm_put_4__hSOSU(InsertCssValidationView__uget_logUtil(this), jgetf_EXCEPTION(InsertCssValidationView__uget_commonStrings(this)), this, jr_str(jr_lit("jls_6080306ba09febb0")), l_e)
+            if (jexc != 0) then
+                return 0
+            end if
+        end if
+        jthrow(l_e)
+        if (jexc != 0) then
+            return 0
+        end if
+    end if
+    if (jexc != 0) then
+        return 0
+    end if
+    return 0
+    return 0
+end function
+InsertCssValidationView__m_getTransformInfoInterface_0 = function(this)
+    return CssCustomizerView__m_getTransformInfoInterface_0(this)
+    return 0
+    return 0
+end function
+// The String literals (UTF-16 code units) of this file
+jlsc["jls_62414c80922aa012"] = [83, 116, 97, 114, 116, 101, 100, 32, 86, 97, 108, 105, 100, 97, 116, 105, 111, 110]
+jlsc["jls_3d7dc30b9b4abc2a"] = [70, 97, 105, 108, 101, 100, 32, 116, 111, 32, 118, 97, 108, 105, 100, 97, 116, 101]
+jlsc["jls_58b2ebb80fbccc5a"] = [70, 97, 105, 108, 101, 100, 32, 116, 111, 32, 103, 101, 110, 101, 114, 97, 116, 101, 32, 118, 97, 108, 105, 100, 97, 116, 105, 111, 110, 32, 101, 114, 114, 111, 114, 32, 105, 110, 102, 111]
+jlsc["jls_1b8ca7cb41b8f223"] = [118, 97, 108, 105, 100, 97, 116, 105, 111, 110, 73, 110, 102, 111, 40, 41]
+jlsc["jls_cecfced3ac391c3b"] = [69, 114, 114, 111, 114, 32, 71, 101, 116, 116, 105, 110, 103, 32, 86, 97, 108, 105, 100, 97, 116, 105, 111, 110, 32, 73, 110, 102, 111]
+jlsc["jls_6080306ba09febb0"] = [118, 105, 101, 119, 40, 41]
+
