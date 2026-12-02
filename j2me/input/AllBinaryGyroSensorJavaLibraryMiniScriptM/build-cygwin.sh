@@ -9,9 +9,12 @@
 # generator checks the program statically: missing classes, unresolved members, undefined functions, argument counts,
 # undeclared names, literal keys, duplicate functions, reserved names. Then command-line MiniScript runs the program:
 # it compiles the whole program first (a "Compiler Error" line: a syntax error, or an assignment MiniScript 2 rejects),
-# then runs the runtime setup and every static initializer, then prints "MiniScript program initialized". MiniScript
-# exits 0 after an error, so a "Runtime Error" or "Compiler Error" line, a missing "MiniScript program initialized" line
-# or the timeout (exit 124) fails the module.
+# then runs the runtime setup and every static initializer, then prints "MiniScript program initialized". An exception a
+# static initializer leaves is reported ("MiniScript static initializer X__clinit left exception ...", every such line is
+# echoed to the build log) and reset, not a failure (Tier 3, as Hare/Berry/GNU Awk); the run ends with the count line
+# "MiniScript static initializers run: N (K left an exception)". MiniScript exits 0 after an error, so a "Runtime Error"
+# or "Compiler Error" line, a missing count line, a missing "MiniScript program initialized" line or the timeout (exit
+# 124) fails the module.
 # This project's sources are written to <output>/src.
 # Arguments: source_dir output_dir object_dir dependency_dir runtime_dir compiler "flags" artifactId fail_on_error
 # compiler: miniscript.exe (MINISCRIPT_EXE in the environment overrides it); flags: the run's timeout in seconds
@@ -126,8 +129,10 @@ errors=$((errors + findings))
 # initializer. MiniScript exits 0 after an error, so an error line fails the run too (a timeout exits 124).
 output="$(timeout "$run_seconds" "$compiler" "$(cygpath -w "$short_tree/jprogram.ms")" < /dev/null 2>&1)"
 status=$?
-echo "$output" | head -60
-if [ "$status" != "0" ] || echo "$output" | grep -q -E '(Runtime|Compiler) Error' || ! echo "$output" | grep -q "^MiniScript program initialized"; then
+echo "$output" | grep -v -E '^MiniScript static initializer .* left exception' | head -60
+# Every reported and reset static initializer exception reaches the build log
+echo "$output" | grep -E '^MiniScript static initializer .* left exception'
+if [ "$status" != "0" ] || echo "$output" | grep -q -E '(Runtime|Compiler) Error' || ! echo "$output" | grep -q -E '^MiniScript static initializers run: [0-9]+ \([0-9]+ left an exception\)' || ! echo "$output" | grep -q "^MiniScript program initialized"; then
     echo "$output" | grep -E '(Runtime|Compiler) Error' | head -5
     errors=$((errors + 1))
 fi
