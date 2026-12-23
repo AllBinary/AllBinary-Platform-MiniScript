@@ -26,3 +26,9 @@ Travis Berthelot travisberthelot@allbinary.com
 ## Instructions
 
 Use the instructions from https://github.com/AllBinary/AllBinary-Platform
+
+<!-- polyglot-cards -->
+## Language Honors
+
+<a href="https://github.com/AllBinary/LanguageCreators/blob/main/JoeStrout_MiniScript.png"><img src="https://raw.githubusercontent.com/AllBinary/LanguageCreators/main/JoeStrout_MiniScript.png" width="400" alt="Joe Strout — MiniScript"></a>
+<!-- /polyglot-cards -->
